@@ -1,3 +1,2 @@
-I am a software engineer.
-
-My day job is being a PhD student in [Automatic control lab](https://la3.epfl.ch) at EPFL Lausanne, and I mainly work on high-performance numerical tools optimization and optimal control.
+I work on making optimal control fast enough to run on real hardware: modeling languages, code generators and numerical solvers for model predictive control. 
+I am part of the [Predictive Control Lab](https://la3.epfl.ch) at EPFL Lausanne.
